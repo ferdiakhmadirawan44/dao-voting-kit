@@ -475,8 +475,8 @@ export const sampleData: DaoData = {
     taglineId: "DAO-nya builder Indonesia",
     taglineEn: "The DAO of Indonesian builders",
     senderEmail: "governance@nusantaradao.org",
-    voteUrl: "https://ferdiakhmadirawan44.github.io/dao-voting-kit/docs/VotingPage.html",
-    resultsUrl: "https://ferdiakhmadirawan44.github.io/dao-voting-kit/docs/QuorumDashboard.html",
+    voteUrl: "https://ferdiakhmadirawan44.github.io/dao-voting-kit/VotingPage.html",
+    resultsUrl: "https://ferdiakhmadirawan44.github.io/dao-voting-kit/QuorumDashboard.html",
     discordUrl: "https://example.com/dao/discord",
   },
   proposal: {
